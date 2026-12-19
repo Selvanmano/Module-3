@@ -15,9 +15,6 @@ To write a Python program that filters out and returns all elements from a list 
 
 ## 🧾 Program
 ```
-## 🧾 Program
-
-```python
 import re
 
 l1 = []
